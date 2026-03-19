@@ -1,0 +1,39 @@
+.navbar-brand{
+    font-size: 30px;
+    font-weight: bold;
+    color: #724a8d;
+    font-weight: bold;
+    
+}
+ .display-4{
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+    
+}
+
+.lead{
+    text-align: center;
+    font-weight: bold;
+}
+
+.badge text-bg-warning{
+    gap: 20px;
+}
+
+.card{
+    margin: 20px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #724a8d;
+}
+
+.card-body{
+    background-color: #e1b8fd;
+}
+.card-text{
+    color: #724a8d;
+    font-weight: bold;
+   
+}
